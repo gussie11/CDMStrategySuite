@@ -1,0 +1,256 @@
+{
+    "rubie": {
+        "lenses": [
+            {
+                "id": "RIPPLE",
+                "label": "RIPPLE (Indirectly Affected)",
+                "description": "Downstream impact, disruption, shared resource, shared service, and shadow processes."
+            },
+            {
+                "id": "USER",
+                "label": "USER (Direct Usage)",
+                "description": "Usability, effort, operation, and day-to-day engagement."
+            },
+            {
+                "id": "BENEFACTOR",
+                "label": "BENEFACTOR (Outcome Owner)",
+                "description": "Intangible outcomes, productivity, employee motivation, strategy, company fit, value realization, general benefit."
+            },
+            {
+                "id": "IMPLEMENTOR",
+                "label": "IMPLEMENTOR (Deployment)",
+                "description": "Feasibility, complexity, service, training, platform, tech stack, compliance, legal, and integration."
+            },
+            {
+                "id": "ECONOMIC BUYER",
+                "label": "ECONOMIC BUYER (Budget)",
+                "description": "ROI, financial risk, and opportunity cost. Tangible outcomes."
+            }
+        ]
+    },
+    "crush": {
+        "definition_summary": "Adoption is the state in which a customer can successfully and sustainably use a product or service to achieve their intended outcomes within their real operating environment. Perceived value is a prediction of future adoption success. In CRUSH, adoption is not binary (installed vs. not installed). It is a multidimensional condition determined by five factors.",
+        "factors": [
+            {
+                "id": "Change",
+                "label": "Change",
+                "description": "The customer’s defined improvement from the current state to the future state. This is a subjective change."
+            },
+            {
+                "id": "Results",
+                "label": "Results",
+                "description": "The measurable outcomes that indicate success. This is the objective outcome."
+            },
+            {
+                "id": "Usage",
+                "label": "Usage",
+                "description": "Usage is the routine operational interaction between users and the solution that converts intended change into measurable outcomes."
+            },
+            {
+                "id": "Support",
+                "label": "Support",
+                "description": "The organizational, technical, and human enablement required to maintain use."
+            },
+            {
+                "id": "Harmonization",
+                "label": "Harmonization",
+                "description": "Alignment with the customer’s constraints, dependencies, risks, and ripple effects across the organization. These are the organizational issues that could stop the adoption."
+            }
+        ],
+        "ai_interpretation": "A validated alignment between intended outcomes, real-world usage behavior, and organizational compatibility over time."
+    },
+    "cdm": {
+        "stages": [
+            {
+                "id": 0,
+                "label": "Stage 0 - Aware",
+                "definition": "No decision made yet; awareness of a problem or opportunity."
+            },
+            {
+                "id": 1,
+                "label": "Stage 1 - Sourced",
+                "definition": "Sourcing is completed. Budget and authority are achieved. At the end of the Sourced stage new goal is to select one supplier from the list."
+            },
+            {
+                "id": 2,
+                "label": "Stage 2 - Selected",
+                "definition": "The final choice has been made but not yet formalized. In e-commerce, this is the shopping cart. The effort is to select the supplier that best fits the customer."
+            },
+            {
+                "id": 3,
+                "label": "Stage 3 - Ordered",
+                "definition": "Contracts signed, purchase completed. First order sent."
+            },
+            {
+                "id": 4,
+                "label": "Stage 4 - Usage (Initial)",
+                "definition": "First steps of implementation and user adoption. This is the beginning of the product or service's value being recognized."
+            },
+            {
+                "id": 5,
+                "label": "ADOPTION (Stage 5)",
+                "definition": "[Note: This stage is individual to the customer and perception-based; AI provides general context only and cannot assess individual perception.]"
+            },
+            {
+                "id": 6,
+                "label": "Stage 6 - Assessment",
+                "definition": "Formal or informal review of value realized and performance (Skip Stage 5). The customer is assessing renewal (replacement, reordering), addition or modification, or expansion with a different product or location."
+            },
+            {
+                "id": 7,
+                "label": "Stage 7 - Renew",
+                "definition": "Decision to continue the service (renewal, reordering, replenishing)."
+            },
+            {
+                "id": 8,
+                "label": "Stage 8 - Add",
+                "definition": "Decision to increase usage, upgrade, modify, or add modules."
+            },
+            {
+                "id": 9,
+                "label": "Stage 9 - Expand",
+                "definition": "Decision to roll out to other departments or regions, or an additional product."
+            }
+        ],
+        "transition_definitions": {
+            "0->1": "Mobilizing: Internal consensus building and identifying the need for a solution. Consensus builds into a business case for change. Sources are found. Preliminary pricing is received from suppliers. The need and preliminary requirements are defined. Short list of suppliers.",
+            "1->2": "(Decide): Decide on the supplier. Mitigate risk. Evaluate proposals and suppliers from the short list. Understand the implications, implementation, and value of suppliers' proposals. If negotiation occurs before selection, negotiate the terms. Make a final selection.",
+            "2->3": "(Order Prep): Order preparation: Do everything necessary to prepare the first order. Complete any final negotiations.",
+            "3->Prepare for Use": "Complete all tasks and activities to begin using the product or service.",
+            "4->6": "(Value Stage): The product delivers the desired value. This includes service, support, documentation, and usage."
+        },
+        "scope_options": {
+            "1. Strategic Overview": [
+                "Full Map (0-9)"
+            ],
+            "2. Phased Lifecycle": [
+                "First Order (0-3)",
+                "Order to Use (3-4)",
+                "Use & Assess (4 & 6)",
+                "Renew / Expand (7-9)"
+            ],
+            "3. Deep Dive (Granular)": [
+                "Aware-Source (0-1)",
+                "Source-Select (1-2)",
+                "Select-Order (2-3)",
+                "Order-Use (3-4)",
+                "Order-Assess (4-6)",
+                "Assess-Renew (6-7)",
+                "Assess-Add (6-8)",
+                "Assess-Expand (6-9)"
+            ]
+        },
+        "view_mapping": {
+            "Full Map (0-9)": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+            ],
+            "First Order (0-3)": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "Order to Use (3-4)": [
+                3,
+                4
+            ],
+            "Use & Assess (4 & 6)": [
+                4,
+                6
+            ],
+            "Renew / Expand (7-9)": [
+                7,
+                8,
+                9
+            ],
+            "Aware-Source (0-1)": [
+                0,
+                1
+            ],
+            "Source-Select (1-2)": [
+                1,
+                2
+            ],
+            "Select-Order (2-3)": [
+                2,
+                3
+            ],
+            "Order-Use (3-4)": [
+                3,
+                4
+            ],
+            "Order-Assess (4-6)": [
+                4,
+                6
+            ],
+            "Assess-Renew (6-7)": [
+                6,
+                7
+            ],
+            "Assess-Add (6-8)": [
+                6,
+                8
+            ],
+            "Assess-Expand (6-9)": [
+                6,
+                9
+            ]
+        },
+        "node_positions": {
+            "0": {
+                "left": "5%",
+                "top": "78%"
+            },
+            "1": {
+                "left": "5%",
+                "top": "38%"
+            },
+            "2": {
+                "left": "33%",
+                "top": "12%"
+            },
+            "3": {
+                "left": "78%",
+                "top": "12%"
+            },
+            "4": {
+                "left": "92%",
+                "top": "22%"
+            },
+            "5": {
+                "left": "92%",
+                "top": "48%"
+            },
+            "6": {
+                "left": "70%",
+                "top": "78%"
+            },
+            "7": {
+                "left": "49%",
+                "top": "50%"
+            },
+            "8": {
+                "left": "39%",
+                "top": "50%"
+            },
+            "9": {
+                "left": "29%",
+                "top": "50%"
+            }
+        },
+        "granularity_instructions": {
+            "OVERVIEW": "ALTITUDE: STRATEGIC OVERVIEW. Provide a high-level summary of what the customer is doing generally at each stage. Focus on broad organizational behavior and strategic outcomes. Aim for 1-2 essential items per lens.",
+            "KEY_EVENTS": "ALTITUDE: KEY EVENTS. Zoom in to the key events, major milestones, and critical decision points happening at each stage. Focus on what triggers movement. Aim for 2-3 items per lens.",
+            "STREET_VIEW": "ALTITUDE: STREET VIEW DETAIL. Provide EXHAUSTIVE detail. Map every granular micro-step, internal friction point, specific approval, and transition activity. This is 'Street View'. Aim for 5-8 distinct items per lens per stage to ensure no detail is missed."
+        }
+    }
+}
